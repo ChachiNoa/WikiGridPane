@@ -41,7 +41,7 @@ public class HelloApplication extends Application {
         // Para que las columnas se expandan
         for (int i = 0; i < 4; i++) {
             ColumnConstraints cc = new ColumnConstraints(); //Crear columnas con comportamientos
-            cc.setHgrow(Priority.ALWAYS); //La columna debe de ocupar todo el espacio posible
+            cc.setHgrow(Priority.ALWAYS); //La columna debe de ocuparTodo el espacio posible
             cc.setPercentWidth(100.0 / 5); //El porcentaje que debe ocupar la comulma (20%)
             grid.getColumnConstraints().add(cc); //Añades la columna con su configuración
         }
@@ -49,7 +49,7 @@ public class HelloApplication extends Application {
         // Para que las filas se expandan
         for (int i = 0; i < 7; i++) {
             RowConstraints rc = new RowConstraints(); //Crear filas con comportamientos
-            rc.setVgrow(Priority.ALWAYS); //La fila debe de ocupar todo el espacio posible
+            rc.setVgrow(Priority.ALWAYS); //La fila debe de ocuparTodo el espacio posible
             rc.setPercentHeight(100.0 / 7); //El porcentaje que debe ocupar la comulma (~15%)
             grid.getRowConstraints().add(rc); //Añades la fila con su configuración
         }
